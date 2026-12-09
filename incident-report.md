@@ -384,7 +384,7 @@ I recognized 7 domains as clients of our agency and checked all 7. The kit was l
 
 *The dates are modification dates shown by cPanel File Manager. A modification date shows when a file was last written, not necessarily when the attack happened.*
 
-*Dates recorded for Accounts 3, 5 and 6 without a record of which is which: 25 Mar 2026, 18–19 Mar 2026 and 25 Mar 2026. The earliest date across all six accounts is 8 Mar 2026 (Account 4).*
+*Account 3 has three File Manager dates: the root of `public_html` 9 Mar 2026, `13_james/` 25 Mar 2026 and `12_kingston/` 27 Apr 2026. The table shows the earliest. In Account 5, `novedades/` and `tiendas/` are both 18 Mar 2026. For Account 6 I did not record the date. The earliest date across all seven accounts is 8 Mar 2026 (Account 4).*
 
 ## 7. Root cause analysis
 
