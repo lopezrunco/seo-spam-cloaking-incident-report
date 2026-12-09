@@ -16,11 +16,11 @@
 | Author | `Damian Lopez Runco` |
 | Report date | `7 Dec 2026` |
 | Client / organisation | `Pet shop company from Uruguay` |
-| Affected assets | `6 cPanel accounts under the agency's WHM` |
+| Affected assets | `7 cPanel accounts under the agency's WHM (Live in 6. Account 7 is known from a 11 Aug 2026 backup)` |
 | Incident type | `SEO-spam cloaking` |
 | Detected | `10 Nov 2026, during a monthly AppSec audit of the company e-Commerce` |
 | Estimated start | `8 Mar 2026, the earliest file modification date found in the compromised accounts (cPanel File Manager)` |
-| Status | Malicious files removed from the six accounts (Account 1: 10 Nov 2026, Accounts 2 to 6: 8 Dec 2026), each followed by a clean Googlebot `User-Agent` check. Root cause still unknown |
+| Status | Malicious files removed from the six accounts where the kit was live (Account 1: 10 Nov 2026, Accounts 2 to 6: 8 Dec 2026). The kit of Account 7 was removed when the site was rebuilt in Aug 2026. Each cleaning was followed by a clean Googlebot `User-Agent` check. I kept the output only for Account 1. Root cause still unknown. |
 | Confidentiality | `written permission from my manager, 8 Dec 2026` |
 
 **Confidence labels:** *Confirmed* (seen in evidence I hold) · *Likely* (best-supported, not proven) · *Hypothesis* (plausible, needs evidence) · *Unknown* (not investigated or not answerable).
@@ -31,18 +31,18 @@
 
 A routine AppSec audit of the client's e-commerce site revealed SEO-spam cloaking files in its filesystem.
 
-The issue that triggered the investigation was the `about` (`/nosotros`) page, which losts its styles during the audit's update round. The cause was a static copy of `/nosotros` ponting to files that no longer existed.  
+The issue that triggered the investigation was the `about` (`/nosotros`) page, which lost its styles during the audit's update round. The cause was a folder named `/nosotros` in `public_html`, which had a static copy of the page, so the visitors were not getting the live Wordpress page.  
 
-The compromise affected not only the hosting account of the client, but 6 accounts in total in the shared hosting account of the agency. This means a reputational risk for the clients involved, as their websites were being used for SEO, which might trigger a blacklisting of their domains. 
+The compromise affected not only the hosting account of the client, but 7 accounts in total in the shared hosting account of the agency (live in 6 of them and the seventh from a backup of the old website from 11 Aug 2026). This means a reputational risk for the clients involved, as their websites were being used for SEO, which might trigger a blacklisting of their domains. 
 
 The incident was reported to my manager.
 
-At the date, I confirmed that six accounts under the agency's WHM were compromised. 
-The cause is still unknown, but I suspect a compromise of the entire agency's reseller account, as all six accounts share it.
+At the date, I confirmed that seven accounts under the agency's WHM were compromised: six with the kit live and one from a backup. 
+The cause is still unknown, but I suspect a compromise of the entire agency's reseller account, as all seven accounts share it.
 
 Recommendations:
-- Rotate the credentials of all the affected accounts.
-- Clean the comromised filesystems.
+- Rotate the cPanel and CMS credentials of accounts 2 to 7. Only Account 1 and the WHM have been rotated.
+- Check the rest of the agency's sites for the kit. I only checked the domains I recognised in the attacker's list.
 - Implement a MFA policy for all the WHM accounts. 
 - Ask the host provider for the logs of all the affected accounts mimimum since February 2026 as well as the WHM and reseller history. 
 
