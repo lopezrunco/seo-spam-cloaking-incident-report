@@ -21,7 +21,7 @@
 | Detected | `10 Nov 2026, during a monthly AppSec audit of the company e-Commerce` |
 | Estimated start | `8 Mar 2026, the earliest file modification date found in the compromised accounts (cPanel File Manager)` |
 | Status | Malicious files removed from the six accounts where the kit was live (Account 1: 10 Nov 2026, Accounts 2 to 6: 8 Dec 2026). The kit of Account 7 was removed when the site was rebuilt in Aug 2026. Each cleaning was followed by a clean Googlebot `User-Agent` check. I kept the output only for Account 1. Root cause still unknown. |
-| Confidentiality | `written permission from my manager, 8 Dec 2026` |
+| Confidentiality | `written permission from my manager, 9 Dec 2026` |
 
 **Confidence labels:** *Confirmed* (seen in evidence I hold) · *Likely* (best-supported, not proven) · *Hypothesis* (plausible, needs evidence) · *Unknown* (not investigated or not answerable).
 
@@ -410,6 +410,7 @@ The evidence that would settle this, is the hosting provider records (WHM login 
 
 - Account 1: A crawler `User-Agent` received a spam page of 1,145,954 bytes, versus 225,509 bytes for a normal browser (curl test, section 6). Visitors saw a static copy of the page instead of the live one, and the style were broken after the audit's update round.
 - Accounts 3 and 6: A Googlebot `User-Agent` in the browser returned gambling pages (screenshots 13 and 14).
+- Account 4: On 8 Dec 2026, before the cleaning, `/ofertas` returned a gambling page to a Googlebot `User-Agent` (Screenshot 17). With a normal browser, `/ofertas` and `/novedades` showed pages of another organization, not the client's own content (Screenshots 16 and 18).
 - Hidden links: `mail/index.html` of Account 1 holds  8,120 hidden links to the client's own `/nosotros` page (section 5.2).
 
 **Potential impact:**
@@ -419,21 +420,21 @@ The evidence that would settle this, is the hosting provider records (WHM login 
 
 **Not assessed:**
 - Did Google indexed the spam content? I can check it with a `site:` search for the spam keywords and the Search Console coverage report.
-- Did the other accounts (2, 4 and 5) returned the spam to crawlers? I found the kit files, but didn't run the `User-Agent` test.
+- Did the other accounts (2, 5 and 7) return the spam to crawlers? I found the kit files, but didn't run the `User-Agent` test before cleaning (In the case of Account 7, before the rebuild).
 - Were there any other backdoor or malicious file outisde the kits I found?
 - Did any customer data (orders, accounts) was accessed? I have no logs to answer it.
 
 ## 9. Response
 
-- **Containment:** In Account 1, I rotated the credentials of the cPanel account and the CMS administrators. On 8 Dec 2026 I rotated the WHM credentials. The cPanel and CMS credentials of Accounts 2 to 6 have not been rotated.
+- **Containment:** In Account 1, I rotated the credentials of the cPanel account and the CMS administrators. On 8 Dec 2026 I rotated the WHM credentials. The cPanel and CMS credentials of Accounts 2 to 7 have not been rotated.
 
-- **Eradication:** In Account 1 (10 Nov 2026), I downloaded and hashed the evidence, then removed the malicious files from the filesystem. For Accounts 2 to 6 I downloaded and hashed the evidence on 13 Nov 2026, reported them to my manager, and removed the malicious files on 8 Dec 2026 after my manager's instruction. I did not download the kit files in the root of Account 3's `public_html` before deleting them, so I have no hashes for them.
+- **Eradication:** In Account 1 (10 Nov 2026), I downloaded and hashed the evidence, then removed the malicious files from the filesystem. For Accounts 2 to 6 I downloaded and hashed the evidence on 13 Nov 2026, reported them to my manager, and removed the malicious files on 8 Dec 2026 after my manager's instruction. On 8 Dec 2026, before the cleaning, I also downloaded and hashed the kit files in the root of the `public_html` of Account 3. In Account 7, the kit disappeared when the site was rebuilt in Aug 2026.
 
 - **Recovery:** In Account 1, I made a full backup and updated the plugins, themes and CMS core of the sites in the agency's scope.
 
 - **Verification:** In Account 1, I requested `/nosotros` with `curl` using a Googlebot `User-Agent` and counted the lines containing `slot gacor`; the result was `0` after the cleanup (screenshot 06, section 4). On 8 Dec 2026 I ran a Googlebot `User-Agent` check on Accounts 2 to 6 after cleaning them, and all were clean; I did not keep the output.
 
-- **Communication:** I escalated the incident to my manager by email on 10 Nov 2026 and updated the escalation on 13 Nov 2026 with the five additional accounts. My manager informed the hosting provider. I'm not aware of any other communication. I obtained written permission to publish this report from my manager on 8 Dec 2026.
+- **Communication:** I escalated the incident to my manager by email on 10 Nov 2026 and updated the escalation on 13 Nov 2026 with the five additional accounts. My manager informed the hosting provider. I found the seventh account on 9 Dec 2026 in a backup of the old site and reported it to my manager on 9 Dec 2026. I'm not aware of any other communication. I obtained written permission to publish this report from my manager on 9 Dec 2026.
 
 ## 10. Findings and recommendations
 
