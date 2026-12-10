@@ -330,14 +330,14 @@ Domains (defanged), seen in `mail/index.html` of Account 1 and during the dynami
 - `wonderfull88[.]cwhonors[.]org`: `og:image`
 - `serdangberdagaikab[.]com`: `amphtml` link, 7 external links, open directory listing with 296 folders.
 
-File hashes (unique, from the kit files in Accounts 1–6; "Accounts" = where each hash was found):
+File hashes (unique, from the kit files in Accounts 1-7; "Accounts" = where each hash was found):
 
 | File | SHA-256 | Files with this hash | Accounts |
 |---|---|---|---|
 | `google56ebde751572eee0.html` | `5307ad0d0952edbb6a51a57693a9974221e30fc6218bc6994a5cd5b92f008b44` | 1 | 3 |
 | `google5d33d1e254c564e8.html` | `a1954e1a6d4456eb1831d4195ab728ed82679ff062037caa9aff1c3178faf9e5` | 2 | 4 |
 | `google7bc0f0042565a535.html` | `ef8ffd6339257e71581c2d51857852ff04679ee056530b4d6d20374353e61d65` | 1 | 3 |
-| `googlecd301594f3d47276.html` | `e96e84de3d7a760390a836fb7c97601e6f4a705b8557bbe13ef704cfdd50e345` | 3 | 1, 5 |
+| `googlecd301594f3d47276.html` | `e96e84de3d7a760390a836fb7c97601e6f4a705b8557bbe13ef704cfdd50e345` | 4 | 1, 3, 5 |
 | `home (2).zip` | `8d2f8faff2f195740b490ac260a65ac060468ea66c984afc4778b0d8628d8781` | 1 | 5 |
 | `home.html` (empty file) | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` | 3 | 2, 4, 5 |
 | `home.zip` | `9b92c1015ce904887ffedc58c8188522c24664902355f7b0547bcfe48833979c` | 1 | 5 |
@@ -350,7 +350,7 @@ File hashes (unique, from the kit files in Accounts 1–6; "Accounts" = where ea
 | `index-old.php` | `4f5ffe3881bdd6723507ac88b18e24bf8701fd17c0d38b8aaad7b5950f1af4dd` | 1 | 3 |
 | `index-old.php` | `3df2d6299a76a87c487c374b5da420df229ae742e54c4eb94fe3b3c62a083d83` | 1 | 5 |
 | `index-old.php` | `1dad8cc34559b95938fb71d5f6c771ff95d7a9da7740212ff18222ceff044acc` | 1 | 1 |
-| `index-old.php` | `d87cf03a8a96af3f7fa6ea0b4a079e515061ec0b4fed813bda6861dabbf93cdf` | 1 | 3 |
+| `index-old.php` | `d87cf03a8a96af3f7fa6ea0b4a079e515061ec0b4fed813bda6861dabbf93cdf` | 2 | 3 |
 | `index-old.php` | `3cbcbd83d4facad41d37a0f7be4531482f0afcb839b3105eb82c6fefafbd952e` | 1 | 4 |
 | `index-old.php` | `ff02fdc1a9484471140f21c2aec9c78bbc3d3978c2d5adaab8e8b1a5380a44cd` | 1 | 4 |
 | `index-old.php` | `cda5e27943e36f6c1314523b5ddb2f74298f32454abf118ac23a25f49d4e27c7` | 1 | 5 |
@@ -359,7 +359,7 @@ File hashes (unique, from the kit files in Accounts 1–6; "Accounts" = where ea
 | `index.html` | `9c0b60ada22ec6affda86eca9436cd0c53df04ce1bc06598657788c6c37c0303` | 1 | 4 |
 | `index.html` | `00bd805b098abd7a86ec4ad2e09dce2692784f8b87b1528e1b35f733eda6a0de` | 1 | 6 |
 | `index.php` | `0079114746bbdcfc78ed5ba5449018e0129d3bbffc1d37ba246fce602b070f5f` | 1 | 1 |
-| `index.php` | `765b58074e526bb3863af417a6cdd999b7167e56da90b541bf7fbf2dbf1f2368` | 2 | 3, 4 |
+| `index.php` | `765b58074e526bb3863af417a6cdd999b7167e56da90b541bf7fbf2dbf1f2368` | 4 | 3, 4, 7 |
 | `index.php` | `ed57a48a5f87de18d978ed54cbfb41760898435225ba3e539f9ea9b682e917c8` | 1 | 4 |
 | `index.php` | `6f155f8c67f442ba4c2264106d1628876b20b68b659f503de3d7fb2efc0f21df` | 1 | 5 |
 | `index.php` | `9d3986c95be80f25665eb864c505813eddc21c40b7220ec290a67e4260111099` | 1 | 6 |
@@ -373,17 +373,22 @@ File hashes (unique, from the kit files in Accounts 1–6; "Accounts" = where ea
 | `sitemap.xml` | `82029d74b03ac1322b2f081d756f149cd7b7f7ebdea9dc5bc812676f68b9f08d` | 1 | 4 |
 | `sitemap.xml` | `95fc164b8f7eef952b329c749ccd5857ede429b3ef35915587230222f50d6c66` | 1 | 4 |
 | `sitemap.xml` | `3a78e960402d5413edfa9bdb1499e67aaf12155b8ff8885b0d9fb314622ae4a9` | 1 | 5 |
+| `google83cb3787dadbd8a3.html` | `d4d63ea21a31e40d9a5d19293134622f4189aaa2587b508a87fd450f1a5aa84c` | 1 | 7 |
+| `index.html` | `8cba949767032695c340a8dd7f377a943b6b1d25675f74c44a5bfb0854c86efb` | 1 | 3 |
+| `index.html` | `b91ac71561a281c01e45e35e518a846f0aa3367bca339306b43e09f0e131ddb6` | 1 | 7 |
+| `sitemap.xml` | `02e68b03881329558d72ddfcc9af31879d7e4d0450319b09ef11143bf2adfe62` | 1 | 3 |
+| `sitemap.xml` | `0c4ba5a3a05bb6c9bd86a7e4e0eeb99c8cee579d930118f1c9ec23ac650f0840` | 1 | 7 |
 
 **Observation: shared Google verification file:** 
 
-`googlecd301594f3d47276.html` has the same name and the same SHA-256 in Accounts 1 and 5 (3 files in total, see Appendix A). 
+`googlecd301594f3d47276.html` has the same name and the same SHA-256 in Accounts 1, 3 and 5 (4 files in total, see Appendix A). 
 According to [Google's Search Console documentation](https://support.google.com/webmasters/answer/9008080), the HTML verification file is unique to the user and associated with their Google account. 
-The same file in two different clients' hosting therefore suggests that the same Google account was used to verify both sites, or that someone copied the file from one to the other. 
+The same file in three different clients' hosting therefore suggests that the same Google account was used to verify the three sites, or that someone copied the file from one to the other. 
 **Likely**: I have no access to Search Console to confirm it.
 
 **Observation: shared `index.php`:** 
 
-`index.php` with SHA-256 `765b58074e526bb3863af417a6cdd999b7167e56da90b541bf7fbf2dbf1f2368` is byte-for-byte identical in Accounts 3 and 4 (2 files, paths in Appendix A). Two different clients' accounts holding the same file means it was not written for either of them. It was copied from a common source (the same kit, or the same person). **Confirmed** for the identical hash. That a single operator is behind it is **Likely**.
+`index.php` with SHA-256 `765b58074e526bb3863af417a6cdd999b7167e56da90b541bf7fbf2dbf1f2368` is byte-for-byte identical in Accounts 3, 4 and 7 (4 files, paths in Appendix A). Three different clients' accounts holding the same file means it was not written for any of them. It was copied from a common source (the same kit, or the same person). **Confirmed** for the identical hash. That a single operator is behind it is **Likely**.
 
 **Observation: shared `robots.txt`:** 
 
