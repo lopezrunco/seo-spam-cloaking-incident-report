@@ -401,14 +401,14 @@ I recognized 7 domains as clients of our agency and checked all 7. The kit was l
 | Account | Evidence folder | Where the kit was found | Earliest file date (File Manager) | Verified by |
 |---|---|---|---|---|
 | 1 (first client) | `v1` | `public_html/nosotros/` and `mail/` | 9 Mar 2026 (screenshot 03) | Googlebot-UA curl test: 1,145,954 bytes returned vs 225,509 for a normal UA; Kit files downloaded and hashed |
-| 2 | `v2` | `mail/` | 16 Mar 2026 (date inside the downloaded zip. No screenshot.) | Kit files downloaded and hashed (`v2`) |
+| 2 | `v2` | `mail/` | 16 Mar 2026 (screenshot 11) | Kit files downloaded and hashed (`v2`) |
 | 3 | `v3` | `public_html/` root, `12_kingston/`, `13_james/` and `mail/` | 9 Mar 2026 (screenshot 22) | Kit files downloaded and hashed (`v3`); Googlebot-UA browser test (screenshot 13) |
 | 4 | `v4` | `public_html/novedades/`, `public_html/ofertas/` and `mail/` | 8 Mar 2026 (screenshot 12) | Kit files downloaded and hashed (`v4`) |
 | 5 | `v5` | `public_html/novedades/`, `public_html/tiendas/` and `mail/` | 18 Mar 2026 (screenshots 23 and 24) | Kit files downloaded and hashed (`v5`) |
 | 6 | `v6` | `public_html/index.php` and `index.html` | not recorded | Kit files downloaded and hashed (`v6`); Googlebot-UA browser test (screenshot 14) |
 | 7 | `v7` | `public_html/` root of the old Joomla site (backup of 11 Aug 2026) | 19 Mar 2026 (date of the files inside the backup zip) | Kit files extracted from the backup `public_html.zip` (SHA-256 `3fb621e6…`) and hashed (`v7`); no Googlebot-UA test, because the site was rebuilt in Aug 2026 |
 
-*The dates are modification dates shown by cPanel File Manager. A modification date shows when a file was last written, not necessarily when the attack happened. Two dates come from inside a zip file instead of a screenshot: Account 2 (a zip I downloaded from file manager) and Account 7 (the backup of 11 Aug 2026). The timezone of dates inside a zip is unknown, so I only use the day.*
+*The dates are modification dates shown by cPanel File Manager. A modification date shows when a file was last written, not necessarily when the attack happened. One date comes from inside a zip file instead of a screenshot: Account 7 (the backup of 11 Aug 2026). The timezone of dates inside a zip is unknown so I only used the day.*
 
 *Account 3 has three File Manager dates: the root of `public_html` 9 Mar 2026 (screenshot 22), `13_james/` 25 Mar 2026 (screenshot 21) and `12_kingston/` 27 Apr 2026 (screenshot 20). The table shows the earliest. In Account 5, `novedades/` (screenshot 24) and `tiendas/` (screenshot 23) are both 18 Mar 2026. For Account 6 I did not record the date. The earliest date across all seven accounts is 8 Mar 2026 (Account 4).*
 
@@ -685,3 +685,16 @@ ACCOUNT  PATH           GBOT_BYTES   VISITOR_BYTES  SPAM_LINES_GBOT
 ```
 
 The script counts the lines of the Googlebot response that contain one of five keywords (`gacor`, `sbobet`, `atlasbet`, `cuanwin`, `asia4d`). It does not count occurrences, and it only covers the URLs listed in `sites.txt`.
+
+### Appendix C: Screenshots:
+
+Each screenshot is named with its number and the account (when it belongs to one). All client domains, names and session details are covered with solid black boxes. Times shown in screenshots are in the timezone of my computer (UK).
+
+| Figure | Account | What it shows |
+|---|---|---|
+| 01 | 1 | The `/nosotros/` page of the client's website broken, which started the investigation |
+| 02 | 1 | The LiteSpeed Cache plugin still reported as outdated after I updated it |
+| 03 | 1 | Files found in `public_html/nosotros/`, with the File Manager dates (9 Mar 2026) |
+| 04 | 1 | Contents of the `mail/` folder in the account's home directory, where the kit files were also found |
+| 05 | 1 | The Googlebot-UA curl test against the normal-visitor test: 1,145,954 bytes against 225,509 (10 Nov 2026) |
+| 06 | 1 | The same Googlebot-UA check after cleaning, with no spam in the response |
