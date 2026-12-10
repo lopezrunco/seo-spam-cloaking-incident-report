@@ -522,94 +522,111 @@ Applying the indicators of section 5.4 to all the sites would show it.
 Original hashes:
 
 ```sh
-3c57290e888de70b9c77e93119ab00eb641dd498f7552afe6463c6a78578b90d  evidence/original/v1/googlebot.html
-3b2dd998668fc6e2f2918450b9b18a07672411e17440aa50f49262f10438ceea  evidence/original/v1/mail/dovecot.index.cache
-3ed8a20cf9d76b541ae3e3b962f941fdfad419020227edcc22428338720ebc6a  evidence/original/v1/mail/dovecot.index.log
-5ccbb4959e2249d3af48fa74dc6a1e8320f99d5ad3309bd7bce4aa9a037217cb  evidence/original/v1/mail/dovecot.list.index.log
-ca5d0496065742fce5e247824760e6ba5bd621886f5f2ea643d3c03f53010f5a  evidence/original/v1/mail/dovecot-quota
-e8f98349d1d5e771a66e191798df75ae2e5b6c8cb10702a1436919f591081af5  evidence/original/v1/mail/dovecot-uidlist
-2ae0f4ce998b8e076342704684f1070ede6ca1094b21601368defcc3f2fd224c  evidence/original/v1/mail/dovecot-uidvalidity
-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  evidence/original/v1/mail/dovecot-uidvalidity.60fd7278
-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  evidence/original/v1/mail/dovecot-uidvalidity.60fd7279
-944ea88dd613bfa4d28897c5c07f166130c7d8af658416dbec4f6d3bad264a04  evidence/original/v1/mail/.Drafts/dovecot.index.log
-c0d26c8dbe2f6627894136f4015e6eece2b488816be9016d4d88b5311ab1c015  evidence/original/v1/mail/.Drafts/dovecot-uidlist
-75690795b16b9fdb2e8403a508a5da54ae7c1490a343135ca451218d41c245c1  evidence/original/v1/mail/index (2).zip
-ba95dbeb5ba4ff17e068b0a3a951d1845a2df6eb5ad6c3d235d7cc9640070ec3  evidence/original/v1/mail/index.html
-912a4add6352d76582e0ed1cad9bed6381dc9618beca0fe28de48ee8a3446a37  evidence/original/v1/mail/index.zip
-60db226fd53a1fbbc318223db6c4e99fcbcbd7c7d6cc4dd13d7a90440d8f0266  evidence/original/v1/mail/.Junk/dovecot.index.log
-e52cb61b2b333de40f7dc7b43f0f6baacfa9b5d9e878c1321b8d3b50d5049345  evidence/original/v1/mail/.Junk/dovecot-uidlist
-8127726f1d8cc78d4b5b1ef703c168e39b1288a7ddc1839e16144b7f5cb08073  evidence/original/v1/mail/mailbox_format.cpanel
-0052891550b195762fa485bdeb0772f75604a13c866b0bdf396c7073290748d5  evidence/original/v1/mail/.mailbox_format.cpanel/dovecot.index.log
-e493262829f05f1759f85ebe9a361eeba5be57a45b6dbe38eb02e6b286468479  evidence/original/v1/mail/.mailbox_format.cpanel/dovecot-uidlist
-b3b4468dc137f1c05897b93e0526bdca2dbc31700e96b8bc3c6ff2a607950097  evidence/original/v1/mail/maildirsize
-69eb1a08a69cd775d7c1c6456fc0f11c60f338334f738d511bf2e773a3b14f73  evidence/original/v1/mail/new/1627222646.M810891P21428.[SERVER_HOSTNAME],S=12220,W=12440
-2525350579adefa05bd629bcd4d30cb51dfd4ab84f1d1dbb6254fc132f003870  evidence/original/v1/mail/new/1640955608.M244504P3259.[SERVER_HOSTNAME],S=1566,W=1598
-d2232226e187667506a48e94600917adeb77b71cecbcaa2859fca559d973397b  evidence/original/v1/mail/new/1738601361.M37708P65106.[SERVER_HOSTNAME],S=4461,W=4542
-bc5b6d9c57fec90dfe765dfdccfb2f35af809ceaa0195c04f2126702f3fb00ad  evidence/original/v1/mail/new/1794294008.M418888P14282.[SERVER_HOSTNAME],S=1599,W=1633
-c8cb88a48977942f36776640a813e21d74fbad991c28e00bbf32095b06f0253a  evidence/original/v1/mail/.Sent/dovecot.index.log
-076f074f567d214ebde8d53f62dd5d072d06e14210ad8b46f5ac5c938f72b765  evidence/original/v1/mail/.Sent/dovecot-uidlist
-373ee17763df63dc198acb0b9e1dfe4e24035410b0519727be629361614a3ce1  evidence/original/v1/mail/.Trash/dovecot.index.log
-46c4e2cccdb8a1ac54dec0a77edd249020df0513b55340355dee9ee2c63f62a5  evidence/original/v1/mail/.Trash/dovecot-uidlist
-143ae77941c1de1457406c7dc5a976dccdecbdb9bb19832508e1c44c6c1a331c  evidence/original/v1/public_html/nosotros/error_log
-e96e84de3d7a760390a836fb7c97601e6f4a705b8557bbe13ef704cfdd50e345  evidence/original/v1/public_html/nosotros/googlecd301594f3d47276.html
-1dad8cc34559b95938fb71d5f6c771ff95d7a9da7740212ff18222ceff044acc  evidence/original/v1/public_html/nosotros/index-old.php
-0079114746bbdcfc78ed5ba5449018e0129d3bbffc1d37ba246fce602b070f5f  evidence/original/v1/public_html/nosotros/index.php
-83d264c49ef8f9565e60fb620cfe6e170fc957b92281bc431ef32aa29b7df7e1  evidence/original/v1/public_html/nosotros/robots.txt
-62ce289e2056f7a980809dafd07b3e66f3191a6d87706e37f2f3ddaa9c94d546  evidence/original/v1/public_html/nosotros/sitemap.xml
-36270cffe44047aa03aa1c914fa2fd42d09db27149689d62c6663b1144c8dba3  evidence/original/v1/raw access/accesslog_[CLIENT_DOMAIN]_11_15_2026
-291267bc417d8346cf50b29a42397b8b37263339861f56d2452238d9b2d4b8f2  evidence/original/v1/raw access/sslaccesslog_[CLIENT_DOMAIN]_11_15_2026
-dd768e9c7628b80fa3399e9a3a03995c213412c7b5ec187ae41a3d70c8b48129  evidence/original/v1/visitor.html
-2dfc6158074b725e08dfa37177eba3180c56ea865de3fa50b530057950f6f489  evidence/original/v2/mail/index (2).zip
-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  evidence/original/v2/mail/index.html
-a06978f058920d4de65e92c78e1135d9693945cb3e6c2a91e6945e749fa57d52  evidence/original/v2/mail/index.zip
-ef8ffd6339257e71581c2d51857852ff04679ee056530b4d6d20374353e61d65  evidence/original/v3/12_kingston/google7bc0f0042565a535.html
-109cc3318534830eceed83a925f0252fee335e19b0e2686d884eb8ac11b5ec0b  evidence/original/v3/12_kingston/index.html
-d87cf03a8a96af3f7fa6ea0b4a079e515061ec0b4fed813bda6861dabbf93cdf  evidence/original/v3/12_kingston/index-old.php
-765b58074e526bb3863af417a6cdd999b7167e56da90b541bf7fbf2dbf1f2368  evidence/original/v3/12_kingston/index.php
-83d264c49ef8f9565e60fb620cfe6e170fc957b92281bc431ef32aa29b7df7e1  evidence/original/v3/12_kingston/robots.txt
-0c28bd9209ed4da3fc29f4bc8634768428c0ad457d283499be68c2abd8ba7b04  evidence/original/v3/12_kingston/sitemap.xml
-5307ad0d0952edbb6a51a57693a9974221e30fc6218bc6994a5cd5b92f008b44  evidence/original/v3/13_james/google56ebde751572eee0.html
-8678144cc620f020124fcc66e4bf27707f0cfd1862981825f06c48868524a304  evidence/original/v3/13_james/index (1).php
-4f5ffe3881bdd6723507ac88b18e24bf8701fd17c0d38b8aaad7b5950f1af4dd  evidence/original/v3/13_james/index-old (1).php
-83d264c49ef8f9565e60fb620cfe6e170fc957b92281bc431ef32aa29b7df7e1  evidence/original/v3/13_james/robots (1).txt
-9caa603cce2e8f521fcff4f1e0e6ce72650a35eb974221848a35ccdf2d581bb0  evidence/original/v3/13_james/sitemap (1).xml
-72125a04ad1429d899227c230477615f2d985f8beba9e33133cdc8e68138cffa  evidence/original/v3/mail/index (1).html
-9c0b60ada22ec6affda86eca9436cd0c53df04ce1bc06598657788c6c37c0303  evidence/original/v4/mail/index.html
-adf14da92f5fa9cdc1d9497adc64a19153325ddf6f808bed5dd108d2b33e3023  evidence/original/v4/public_html/novedades/error_log
-a1954e1a6d4456eb1831d4195ab728ed82679ff062037caa9aff1c3178faf9e5  evidence/original/v4/public_html/novedades/google5d33d1e254c564e8.html
-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  evidence/original/v4/public_html/novedades/index.html
-3cbcbd83d4facad41d37a0f7be4531482f0afcb839b3105eb82c6fefafbd952e  evidence/original/v4/public_html/novedades/index-old.php
-765b58074e526bb3863af417a6cdd999b7167e56da90b541bf7fbf2dbf1f2368  evidence/original/v4/public_html/novedades/index.php
-83d264c49ef8f9565e60fb620cfe6e170fc957b92281bc431ef32aa29b7df7e1  evidence/original/v4/public_html/novedades/robots.txt
-95fc164b8f7eef952b329c749ccd5857ede429b3ef35915587230222f50d6c66  evidence/original/v4/public_html/novedades/sitemap.xml
-9483245b9cba66e66f56b676e4dd7062c845173001858a751a3b20b2e5973cdd  evidence/original/v4/public_html/ofertas/error_log
-a1954e1a6d4456eb1831d4195ab728ed82679ff062037caa9aff1c3178faf9e5  evidence/original/v4/public_html/ofertas/google5d33d1e254c564e8.html
-ff02fdc1a9484471140f21c2aec9c78bbc3d3978c2d5adaab8e8b1a5380a44cd  evidence/original/v4/public_html/ofertas/index-old.php
-ed57a48a5f87de18d978ed54cbfb41760898435225ba3e539f9ea9b682e917c8  evidence/original/v4/public_html/ofertas/index.php
-83d264c49ef8f9565e60fb620cfe6e170fc957b92281bc431ef32aa29b7df7e1  evidence/original/v4/public_html/ofertas/robots.txt
-82029d74b03ac1322b2f081d756f149cd7b7f7ebdea9dc5bc812676f68b9f08d  evidence/original/v4/public_html/ofertas/sitemap.xml
-8d2f8faff2f195740b490ac260a65ac060468ea66c984afc4778b0d8628d8781  evidence/original/v5/mail/home (2).zip
-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  evidence/original/v5/mail/home.html
-9b92c1015ce904887ffedc58c8188522c24664902355f7b0547bcfe48833979c  evidence/original/v5/mail/home.zip
-c007205440db2e460c9cb10526eff660889f4b83abb6e7db8dff60579c935826  evidence/original/v5/mail/index (1).html
-e96e84de3d7a760390a836fb7c97601e6f4a705b8557bbe13ef704cfdd50e345  evidence/original/v5/public_html/novedades/googlecd301594f3d47276.html
-cda5e27943e36f6c1314523b5ddb2f74298f32454abf118ac23a25f49d4e27c7  evidence/original/v5/public_html/novedades/index-old.php
-6f155f8c67f442ba4c2264106d1628876b20b68b659f503de3d7fb2efc0f21df  evidence/original/v5/public_html/novedades/index.php
-83d264c49ef8f9565e60fb620cfe6e170fc957b92281bc431ef32aa29b7df7e1  evidence/original/v5/public_html/novedades/robots.txt
-3a78e960402d5413edfa9bdb1499e67aaf12155b8ff8885b0d9fb314622ae4a9  evidence/original/v5/public_html/novedades/sitemap.xml
-e96e84de3d7a760390a836fb7c97601e6f4a705b8557bbe13ef704cfdd50e345  evidence/original/v5/public_html/tiendas/googlecd301594f3d47276 (1).html
-df6cfd8d018a4cf69a996837af562ceb8d60da7e68ad8b83be31b365f5a794f8  evidence/original/v5/public_html/tiendas/index (1).php
-3df2d6299a76a87c487c374b5da420df229ae742e54c4eb94fe3b3c62a083d83  evidence/original/v5/public_html/tiendas/index-old (1).php
-83d264c49ef8f9565e60fb620cfe6e170fc957b92281bc431ef32aa29b7df7e1  evidence/original/v5/public_html/tiendas/robots (1).txt
-ab2820c017c82b1f17f3b619288def1182de1fa083ad3fc1ab1f440843d2a2c3  evidence/original/v5/public_html/tiendas/sitemap (1).xml
-00bd805b098abd7a86ec4ad2e09dce2692784f8b87b1528e1b35f733eda6a0de  evidence/original/v6/public_html/index.html
-9d3986c95be80f25665eb864c505813eddc21c40b7220ec290a67e4260111099  evidence/original/v6/public_html/index.php
+2f89f6a66ad45d1b5529c6818544a8c96b2da266e714b18550b70795b4f3b1fb  checks/check-2026-12-09.txt
+312bfe11fb9ee41b324b72f61014a6386d3a5a0d877815e52b318456dfe31e78  checks/ua_check.sh
+2dfc6158074b725e08dfa37177eba3180c56ea865de3fa50b530057950f6f489  original/new-evidence/v2/index (2).zip
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  original/new-evidence/v2/index.html
+a06978f058920d4de65e92c78e1135d9693945cb3e6c2a91e6945e749fa57d52  original/new-evidence/v2/index.zip
+ef8ffd6339257e71581c2d51857852ff04679ee056530b4d6d20374353e61d65  original/new-evidence/v3-2/12_kingston/google7bc0f0042565a535.html
+109cc3318534830eceed83a925f0252fee335e19b0e2686d884eb8ac11b5ec0b  original/new-evidence/v3-2/12_kingston/index.html
+d87cf03a8a96af3f7fa6ea0b4a079e515061ec0b4fed813bda6861dabbf93cdf  original/new-evidence/v3-2/12_kingston/index-old.php
+765b58074e526bb3863af417a6cdd999b7167e56da90b541bf7fbf2dbf1f2368  original/new-evidence/v3-2/12_kingston/index.php
+83d264c49ef8f9565e60fb620cfe6e170fc957b92281bc431ef32aa29b7df7e1  original/new-evidence/v3-2/12_kingston/robots.txt
+0c28bd9209ed4da3fc29f4bc8634768428c0ad457d283499be68c2abd8ba7b04  original/new-evidence/v3-2/12_kingston/sitemap.xml
+5307ad0d0952edbb6a51a57693a9974221e30fc6218bc6994a5cd5b92f008b44  original/new-evidence/v3-2/13_james/google56ebde751572eee0.html
+4f5ffe3881bdd6723507ac88b18e24bf8701fd17c0d38b8aaad7b5950f1af4dd  original/new-evidence/v3-2/13_james/index-old.php
+8678144cc620f020124fcc66e4bf27707f0cfd1862981825f06c48868524a304  original/new-evidence/v3-2/13_james/index.php
+83d264c49ef8f9565e60fb620cfe6e170fc957b92281bc431ef32aa29b7df7e1  original/new-evidence/v3-2/13_james/robots.txt
+9caa603cce2e8f521fcff4f1e0e6ce72650a35eb974221848a35ccdf2d581bb0  original/new-evidence/v3-2/13_james/sitemap.xml
+9c441659c5683c872871a7e41dfd7fa6565813eff34736886e6451630c072d2a  original/new-evidence/v3-2/.htaccess
+72125a04ad1429d899227c230477615f2d985f8beba9e33133cdc8e68138cffa  original/new-evidence/v3-2/index.html
+226e891e39d4bb0498aab3e7e66694eb976672e7d5e985fbab8c8a476de274fb  original/new-evidence/v3/google9a6324ba94a01bca.html
+e96e84de3d7a760390a836fb7c97601e6f4a705b8557bbe13ef704cfdd50e345  original/new-evidence/v3/googlecd301594f3d47276.html
+d10832f647c52b66b7ae8f78d9cd2ecf554c45f80b07386eeea8ab315a5dcd9a  original/new-evidence/v3/htaccess.txt
+8cba949767032695c340a8dd7f377a943b6b1d25675f74c44a5bfb0854c86efb  original/new-evidence/v3/index.html
+d87cf03a8a96af3f7fa6ea0b4a079e515061ec0b4fed813bda6861dabbf93cdf  original/new-evidence/v3/index-old.php
+765b58074e526bb3863af417a6cdd999b7167e56da90b541bf7fbf2dbf1f2368  original/new-evidence/v3/index.php
+02e68b03881329558d72ddfcc9af31879d7e4d0450319b09ef11143bf2adfe62  original/new-evidence/v3/sitemap.xml
+3c57290e888de70b9c77e93119ab00eb641dd498f7552afe6463c6a78578b90d  original/v1/googlebot.html
+75690795b16b9fdb2e8403a508a5da54ae7c1490a343135ca451218d41c245c1  original/v1/mail/index (2).zip
+ba95dbeb5ba4ff17e068b0a3a951d1845a2df6eb5ad6c3d235d7cc9640070ec3  original/v1/mail/index.html
+912a4add6352d76582e0ed1cad9bed6381dc9618beca0fe28de48ee8a3446a37  original/v1/mail/index.zip
+143ae77941c1de1457406c7dc5a976dccdecbdb9bb19832508e1c44c6c1a331c  original/v1/public_html/nosotros/error_log
+e96e84de3d7a760390a836fb7c97601e6f4a705b8557bbe13ef704cfdd50e345  original/v1/public_html/nosotros/googlecd301594f3d47276.html
+1dad8cc34559b95938fb71d5f6c771ff95d7a9da7740212ff18222ceff044acc  original/v1/public_html/nosotros/index-old.php
+0079114746bbdcfc78ed5ba5449018e0129d3bbffc1d37ba246fce602b070f5f  original/v1/public_html/nosotros/index.php
+83d264c49ef8f9565e60fb620cfe6e170fc957b92281bc431ef32aa29b7df7e1  original/v1/public_html/nosotros/robots.txt
+62ce289e2056f7a980809dafd07b3e66f3191a6d87706e37f2f3ddaa9c94d546  original/v1/public_html/nosotros/sitemap.xml
+36270cffe44047aa03aa1c914fa2fd42d09db27149689d62c6663b1144c8dba3  original/v1/raw access/accesslog_[CLIENT_DOMAIN]_11_15_2026
+291267bc417d8346cf50b29a42397b8b37263339861f56d2452238d9b2d4b8f2  original/v1/raw access/sslaccesslog_[CLIENT_DOMAIN]_11_15_2026
+dd768e9c7628b80fa3399e9a3a03995c213412c7b5ec187ae41a3d70c8b48129  original/v1/visitor.html
+2dfc6158074b725e08dfa37177eba3180c56ea865de3fa50b530057950f6f489  original/v2/mail/index (2).zip
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  original/v2/mail/index.html
+a06978f058920d4de65e92c78e1135d9693945cb3e6c2a91e6945e749fa57d52  original/v2/mail/index.zip
+ef8ffd6339257e71581c2d51857852ff04679ee056530b4d6d20374353e61d65  original/v3/12_kingston/google7bc0f0042565a535.html
+109cc3318534830eceed83a925f0252fee335e19b0e2686d884eb8ac11b5ec0b  original/v3/12_kingston/index.html
+d87cf03a8a96af3f7fa6ea0b4a079e515061ec0b4fed813bda6861dabbf93cdf  original/v3/12_kingston/index-old.php
+765b58074e526bb3863af417a6cdd999b7167e56da90b541bf7fbf2dbf1f2368  original/v3/12_kingston/index.php
+83d264c49ef8f9565e60fb620cfe6e170fc957b92281bc431ef32aa29b7df7e1  original/v3/12_kingston/robots.txt
+0c28bd9209ed4da3fc29f4bc8634768428c0ad457d283499be68c2abd8ba7b04  original/v3/12_kingston/sitemap.xml
+5307ad0d0952edbb6a51a57693a9974221e30fc6218bc6994a5cd5b92f008b44  original/v3/13_james/google56ebde751572eee0.html
+8678144cc620f020124fcc66e4bf27707f0cfd1862981825f06c48868524a304  original/v3/13_james/index (1).php
+4f5ffe3881bdd6723507ac88b18e24bf8701fd17c0d38b8aaad7b5950f1af4dd  original/v3/13_james/index-old (1).php
+83d264c49ef8f9565e60fb620cfe6e170fc957b92281bc431ef32aa29b7df7e1  original/v3/13_james/robots (1).txt
+9caa603cce2e8f521fcff4f1e0e6ce72650a35eb974221848a35ccdf2d581bb0  original/v3/13_james/sitemap (1).xml
+72125a04ad1429d899227c230477615f2d985f8beba9e33133cdc8e68138cffa  original/v3/mail/index (1).html
+9c0b60ada22ec6affda86eca9436cd0c53df04ce1bc06598657788c6c37c0303  original/v4/mail/index.html
+adf14da92f5fa9cdc1d9497adc64a19153325ddf6f808bed5dd108d2b33e3023  original/v4/public_html/novedades/error_log
+a1954e1a6d4456eb1831d4195ab728ed82679ff062037caa9aff1c3178faf9e5  original/v4/public_html/novedades/google5d33d1e254c564e8.html
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  original/v4/public_html/novedades/index.html
+3cbcbd83d4facad41d37a0f7be4531482f0afcb839b3105eb82c6fefafbd952e  original/v4/public_html/novedades/index-old.php
+765b58074e526bb3863af417a6cdd999b7167e56da90b541bf7fbf2dbf1f2368  original/v4/public_html/novedades/index.php
+83d264c49ef8f9565e60fb620cfe6e170fc957b92281bc431ef32aa29b7df7e1  original/v4/public_html/novedades/robots.txt
+95fc164b8f7eef952b329c749ccd5857ede429b3ef35915587230222f50d6c66  original/v4/public_html/novedades/sitemap.xml
+9483245b9cba66e66f56b676e4dd7062c845173001858a751a3b20b2e5973cdd  original/v4/public_html/ofertas/error_log
+a1954e1a6d4456eb1831d4195ab728ed82679ff062037caa9aff1c3178faf9e5  original/v4/public_html/ofertas/google5d33d1e254c564e8.html
+ff02fdc1a9484471140f21c2aec9c78bbc3d3978c2d5adaab8e8b1a5380a44cd  original/v4/public_html/ofertas/index-old.php
+ed57a48a5f87de18d978ed54cbfb41760898435225ba3e539f9ea9b682e917c8  original/v4/public_html/ofertas/index.php
+83d264c49ef8f9565e60fb620cfe6e170fc957b92281bc431ef32aa29b7df7e1  original/v4/public_html/ofertas/robots.txt
+82029d74b03ac1322b2f081d756f149cd7b7f7ebdea9dc5bc812676f68b9f08d  original/v4/public_html/ofertas/sitemap.xml
+8d2f8faff2f195740b490ac260a65ac060468ea66c984afc4778b0d8628d8781  original/v5/mail/home (2).zip
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  original/v5/mail/home.html
+9b92c1015ce904887ffedc58c8188522c24664902355f7b0547bcfe48833979c  original/v5/mail/home.zip
+c007205440db2e460c9cb10526eff660889f4b83abb6e7db8dff60579c935826  original/v5/mail/index (1).html
+e96e84de3d7a760390a836fb7c97601e6f4a705b8557bbe13ef704cfdd50e345  original/v5/public_html/novedades/googlecd301594f3d47276.html
+cda5e27943e36f6c1314523b5ddb2f74298f32454abf118ac23a25f49d4e27c7  original/v5/public_html/novedades/index-old.php
+6f155f8c67f442ba4c2264106d1628876b20b68b659f503de3d7fb2efc0f21df  original/v5/public_html/novedades/index.php
+83d264c49ef8f9565e60fb620cfe6e170fc957b92281bc431ef32aa29b7df7e1  original/v5/public_html/novedades/robots.txt
+3a78e960402d5413edfa9bdb1499e67aaf12155b8ff8885b0d9fb314622ae4a9  original/v5/public_html/novedades/sitemap.xml
+e96e84de3d7a760390a836fb7c97601e6f4a705b8557bbe13ef704cfdd50e345  original/v5/public_html/tiendas/googlecd301594f3d47276 (1).html
+df6cfd8d018a4cf69a996837af562ceb8d60da7e68ad8b83be31b365f5a794f8  original/v5/public_html/tiendas/index (1).php
+3df2d6299a76a87c487c374b5da420df229ae742e54c4eb94fe3b3c62a083d83  original/v5/public_html/tiendas/index-old (1).php
+83d264c49ef8f9565e60fb620cfe6e170fc957b92281bc431ef32aa29b7df7e1  original/v5/public_html/tiendas/robots (1).txt
+ab2820c017c82b1f17f3b619288def1182de1fa083ad3fc1ab1f440843d2a2c3  original/v5/public_html/tiendas/sitemap (1).xml
+00bd805b098abd7a86ec4ad2e09dce2692784f8b87b1528e1b35f733eda6a0de  original/v6/public_html/index.html
+9d3986c95be80f25665eb864c505813eddc21c40b7220ec290a67e4260111099  original/v6/public_html/index.php
+d4d63ea21a31e40d9a5d19293134622f4189aaa2587b508a87fd450f1a5aa84c  original/v7/public_html/google83cb3787dadbd8a3.html
+a0f4ab2928c378de82dc090ef42a38e3daa8cb6d13153a3f77a7fdb3c4bcc598  original/v7/public_html/.htaccess
+b91ac71561a281c01e45e35e518a846f0aa3367bca339306b43e09f0e131ddb6  original/v7/public_html/index.html
+8746e628b0d3613300c8e56e312aadf4de41dc497156da72407a5bcbd650de1e  original/v7/public_html/index-old.php
+765b58074e526bb3863af417a6cdd999b7167e56da90b541bf7fbf2dbf1f2368  original/v7/public_html/index.php
+003c762cd392e7c377ff5c39c42832f09d206a28a79aff436fa28395b498204d  original/v7/public_html/robots.txt
+0c4ba5a3a05bb6c9bd86a7e4e0eeb99c8cee579d930118f1c9ec23ac650f0840  original/v7/public_html/sitemap.xml
+3fb621e63a5fa3592b318ee5d0543c2afce8ff72b800b6b21c00f7d8c05b72c4  original/v7/public_html.zip
 ```
-*Generated with the command below (82 files):*
+*Generated with the command below, from the `evidence` folder (91 files; 24 mailbox files and 34,619-file folder described below are not listed):*
 
 ```sh
-find evidence/original -type f -print0 | sort -z | xargs -0 sha256sum
+find original checks -type f -not -path 'original/new-evidence/v4 public_html/*' -print0 | sort -z | xargs -0 sha256sum | grep -v -E '/mail/(dovecot|maildirsize|mailbox_format|\.|new/)' | sed -E 's/accesslog_[^_\/]*_11_15_2026/accesslog_[CLIENT_DOMAIN]_11_15_2026/'
 ```
+**Notes on this inventory:**
+
+- The 24 mailbox files of Account 1 (`dovecot*`, `maildirsize` and similar) are kept in my local inventory (115 files in total) and are not listed here. They hold no kit content, and their names include the hosting server's name.
+- `new-evidence/v2` and `new-evidence/v3-2` are a second download of files that are already listed under `v2` and `v3`. The hashes are identical. Their `.htaccess` is not part of the kit.
+- `new-evidence/v3` is the root of Account 3's `public_html`, downloaded on 8 Dec 2026 before the cleaning. `google9a6324ba94a01bca.html` and `htaccess.txt` are leftovers of the site's older Joomla installation and are not part of the kit.
+- `v7` comes from the backup `public_html.zip` of 11 Aug 2026. In it, `index-old.php` appears to be Joomla's own `index.php` renamed, and `robots.txt` (dated 2014) and `.htaccess` (a cPanel handler and an error page line) are not part of the kit.
+- `new-evidence/v4 public_html` (34,619 files, 2.7 GB, downloaded on 8 Dec 2026) is not listed file by file. The SHA-256 of the manifest with every file hash is `16ca327ea06403d0fff599e0fc3cd6de9b02daa478a0b461e808f8d689f438a0`. I have not analysed its contents yet.
+- `checks/` holds the script and the output of the 9 Dec 2026 check (Appendix B).
 
 ### Appendix B: Commands used
 
