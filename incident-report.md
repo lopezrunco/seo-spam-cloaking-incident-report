@@ -48,7 +48,7 @@ Recommendations:
 
 ## 2. Scope, authorization, method and limitations
 - The AppSec audit is mandatory in the agency and the investigation was authorized by my manager. The scope of my investigation goes from the e-Commerce administrator panel to the cPanel account of the website and all the cPanel accounts in our shared hosting.
-- I had access to the filesystems of the sites and all of their CMS administrations. I didn't have shell access. The only server logs I had were the cPanel raw access logs of Account 1, which only cover from `14 Nov 2026 12:16` to `15 Nov 2026 10:37` (UTC) and were downloaded after the cleanup.
+- I had access to the filesystems of the sites and all of their CMS administrations. I didn't have shell access. The only acces logs I had were the cPanel raw access logs of Account 1, which only cover from `14 Nov 2026 12:16` to `15 Nov 2026 10:37` (UTC) and were downloaded after the cleanup. I also hold some `error_log` files collected together with the evidence (Appendix A), which I have not analysed yet.
 
 - **Method**: 
     1. After finding the compromise in Account 1, download the evidence and hash it. I did the same for Accounts 2 to 6 when I found them. For Account 7, I extracted the kit files from my own backup of 11 Aug 2026 on 9 Dec 2026 and hashed them, together with the backup file itself.
