@@ -60,7 +60,7 @@ Recommendations:
     7. Report Accounts 2 to 6 to my manager (13 Nov 2026) and Account 7 (9 Dec 2026).
     8. Repeat the Googlebot `User-Agent` check on all 7 accounts with a script and keep the output (9 Dec 2026).
 - **Evidence handling**: The evidence was hashed and stored locally in my workstation. Only I can access to the evidence. The malicious `.php` and `.html` were copied and executed in an isolated environment for research purposes.
-- **Limitations** I have no logs from the period of the compromise (the logs I have start on `14 Nov 2026`, after the cleanup), so I cannot say how the attacker gained access to the compromised accounts.
+- **Limitations** I have no access logs from the period of the compromise (the access logs I have start on `14 Nov 2026`, after the cleanup), so I cannot say how the attacker gained access to the compromised accounts.
 
 ## 3. Timeline
 
@@ -287,7 +287,7 @@ In Accounts 1 to 5, HTML and/or zip files were also present in `/home/[ACCOUNT]/
 
 ![11 - same technique in other sites](./screenshots/11%20-%20same%20technique%20in%20other%20sites.png)
 
-Account 6 only had `index.php` and `index.html` in the root of `public_html`. Section 6 shows the details for each account.
+Account 3, 6 and 7 had the kit files in the root of `public_html`. Account 6 only had `index.php` and `index.html`. Accounts 3 and 7 also had `index-old.php`. In Account 7 (A Joomla site), `index-old.php` appears to be the site's own original `index.php` renamed, and the kit's `index.php` includes `index.html` for crawlers (I only read its first 30 lines). Section 6 shows the details for each account.
 
 I opened two of the compromised sites (Accounts 3 and 6) in Brave Browser with DevTools set to `Googlebot User-Agent` and both returned gambling pages (`SBOBET88` and `CUANWIN138`) instead of the site's normal content.
 This shows the sites respond differently to the `Googlebot User-Agent` string. It doesn't prove what Google's own crawler received.
@@ -296,13 +296,21 @@ This shows the sites respond differently to the `Googlebot User-Agent` string. I
 
 ![](./screenshots/14%20-%20site%20open%20with%20user%20agent%20googlebot.png)
 
+On 8 Dec 2026, before the cleaning, I ran the same test on Account 4. With a Googlebot `User-Agent`, `/ofertas` returned a gambling page (`ATLASBET88`). With a normal browser, `/ofertas` and `/novedades` showed pages of another organization instead of the client's own content.
+
+![16 - account 4 ofertas normal visitor](./screenshots/16%20-%20account%204%20ofertas%20normal%20visitor.png)
+
+![17 - account 4 ofertas googlebot user agent](./screenshots/17%20-%20account%204%20ofertas%20googlebot%20user%20agent.png)
+
+![18 - account 4 novedades normal visitor](./screenshots/18%20-%20account%204%20novedades%20normal%20visitor.png)
+
 ### 5.3 Related public research
 
 Public research (Sucuri, January 2026) calls this technique **directory shadowing**. In our case, `/nosotros/` was a WordPress page, and a physical folder with the same name existed in `public_html`. The web server served that folder instead of the page.
 
 According to Sucuri's report, web servers such as Apache and Nginx look first for a real folder containing an `index.php`, and only hand the request to WordPress when there isn't one. The same happened on our host: the folder was served and the WordPress page never ran. We found nothing unusual in the CMS itself.
 
-In our case, the oldest kit file I found is dated 8 March 2026 (File Manager modification date), and the kit was found on 10 November 2026 during the audit. Visitors got a static copy of the real page, so nothing looked wrong until that copy lost its styles after the audit's updates. I have no logs, so I can't say the kit was active the whole time.
+In our case, the oldest kit file I found is dated 8 March 2026 (File Manager modification date), and the kit was found on 10 November 2026 during the audit. Visitors got a static copy of the real page, so nothing looked wrong until that copy lost its styles after the audit's updates. I have no access logs from that period, so I can't say the kit was active the whole time.
 
 Quttera (January 2026) describes a different campaign, which it calls the "Z campaign". It has a similar goal: show spam to search crawlers based on the `User-Agent`, and normal content to everyone else. It also mentions fake sitemaps and altered `robots.txt` files, and our kit also had a `sitemap.xml` and a `robots.txt` next to the cloaking `index.php`. 
 The differences are that Quttera's loader sits inside an existing `index.php` with its payload in a hidden dot-directory, while in our case the kit was a separate folder named like a page, and visitors got a static copy of that page, not a redirect.
