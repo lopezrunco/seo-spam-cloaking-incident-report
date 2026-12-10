@@ -512,7 +512,7 @@ Applying the indicators of section 5.4 to all the sites would show it.
 - **A. Evidence inventory**
 - **B. Commands used**
 - **C. Screenshots**
-- **D. Optional: MITRE ATT&CK mapping**
+- **D. MITRE ATT&CK mapping**
 - **E. Publication notes**
 
 ### Appendix A: Evidence inventory (SHA-256)
@@ -714,3 +714,11 @@ Each screenshot is named with its number and the account (when it belongs to one
 | 22 | 3 | File Manager, root of `public_html`: kit files (highlighted) dated 9 Mar 2026, among the files of the old Joomla site dated 2019 |
 | 23 | 5 | File Manager, `public_html/tiendas/`: kit files dated 18 Mar 2026 |
 | 24 | 5 | File Manager, `public_html/novedades/`: kit files dated 18 Mar 2026 |
+
+### Appendix D: MITRE ATT&CK mapping
+
+| Technique | What happened in this incident | Label | Section of the report |
+|---|---|---|---|
+| T1608.006 SEO Poisoning | The attacker deployed kits that served spam only to crawlers and not to normal visitors, in the accounts tested (1, 3, 4 and 6) | *Confirmed* | 5, 8 |
+| T1078 Valid Accounts | The attacker may have used stolen cPanel or CMS credentials to place the files. The root cause was not proven | *Hypothesis* | 7 |
+| T1036.005 Masquerading | Some kit files were named like Google site verification files and the kit was found in folders named like normal pages of the site. The purpose of the names was not proven | *Likely* | 5 |
