@@ -289,6 +289,10 @@ In Accounts 1 to 5, HTML and/or zip files were also present in `/home/[ACCOUNT]/
 
 Account 3, 6 and 7 had the kit files in the root of `public_html`. Account 6 only had `index.php` and `index.html`. Accounts 3 and 7 also had `index-old.php`. In Account 7 (A Joomla site), `index-old.php` appears to be the site's own original `index.php` renamed, and the kit's `index.php` includes `index.html` for crawlers (I only read its first 30 lines). Section 6 shows the details for each account.
 
+The backup of Account 7 (SHA-256 `3fb621e6…`, file date 11 Aug 2026 08:54 UTC) contains the five kit files, all dated 19 Mar 2026 (dates stored in the zip):
+
+![19 - account 7 kit in backup](./screenshots/19%20-%20account%207%20kit%20in%20backup.png)
+
 I opened two of the compromised sites (Accounts 3 and 6) in Brave Browser with DevTools set to `Googlebot User-Agent` and both returned gambling pages (`SBOBET88` and `CUANWIN138`) instead of the site's normal content.
 This shows the sites respond differently to the `Googlebot User-Agent` string. It doesn't prove what Google's own crawler received.
 
