@@ -1,4 +1,4 @@
-# SEO-Spam Cloaking incident on a compromised Woocommerce site
+# Incident Report: SEO-Spam Cloaking Kit Found in Seven Hosting Accounts
 
 ## Writing rules (delete before publishing)
 
@@ -722,3 +722,17 @@ Each screenshot is named with its number and the account (when it belongs to one
 | T1608.006 SEO Poisoning | The attacker deployed kits that served spam only to crawlers and not to normal visitors, in the accounts tested (1, 3, 4 and 6) | *Confirmed* | 5, 8 |
 | T1078 Valid Accounts | The attacker may have used stolen cPanel or CMS credentials to place the files. The root cause was not proven | *Hypothesis* | 7 |
 | T1036.005 Masquerading | Some kit files were named like Google site verification files and the kit was found in folders named like normal pages of the site. The purpose of the names was not proven | *Likely* | 5 |
+
+### Appendix E: Publication notes
+
+**Permission:**
+The publication of this report was allowed in writing by my manager on 9 Dec 2026.
+
+**Privacy:**
+Client domains, hostnames, names of people, organizations, phone numers and session details were covered. I used black boxes, [CLIENT_DOMAIN] in the text and defanged indicators.
+
+**Not published:**
+The evidence files (kit files, backups, logs) are kept private. Only the hashes are published.
+
+**Use of AI:**
+I used an AI assistant as guide, to review the report and to learn some commands. The investigation, the evidence and the conclusions are mine.
