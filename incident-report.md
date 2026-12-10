@@ -636,4 +636,50 @@ find original checks -type f -not -path 'original/new-evidence/v4 public_html/*'
 | 2 | 10 Nov 2026 | Check that the cloaking no longer serves the spam after the cleanup (screenshot 06, section 4) | `curl -s -A "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" "https://[CLIENT_DOMAIN]/nosotros/?x=$RANDOM" \| grep -ci "slot gacor"` |
 | 3 | not recorded | Count the links in `mail/index.html` by destination (section 5.2) | `grep -noE '<a href="[^"]*"' index.html \| sed 's/^[0-9]*://' \| sort \| uniq -c \| sort -rn \| head` |
 | 4 | not recorded | Count the hosts mentioned in `mail/index.html` (section 5.2) | `grep -oE 'https?://[^/"'"'"' <>)\\]+' index.html \| sort \| uniq -c \| sort -rn` |
-| 5 | not recorded | Hash all the collected evidence (Appendix A) | `find evidence/original -type f -print0 \| sort -z \| xargs -0 sha256sum` |
+| 5 | 10 Dec 2026 (earlier runs not recorded) | Hash the collected evidence (Appendix A) | The command printed under the list in Appendix A |
+| 6 | 9 Dec 2026 | Hash the Account 7 backup, show its file date and list the kit files inside it (screenshot 19, section 5.2) | `sha256sum public_html.zip`, `stat -c '%y  %s bytes  %n' public_html.zip` and `unzip -l public_html.zip \| grep -E ' public_html/(google83cb3787dadbd8a3\.html\|index\.html\|index-old\.php\|index\.php\|sitemap\.xml)$'` |
+| 7 | 9 Dec 2026 | Extract the kit files and two other small files from the backup into the evidence folder (`v7`) | `unzip -o public_html.zip public_html/index.php public_html/index-old.php public_html/index.html public_html/sitemap.xml public_html/google83cb3787dadbd8a3.html public_html/robots.txt public_html/.htaccess` |
+| 8 | 9 Dec 2026 | Hash the extracted files, read the kit's `index.php`, read the first 30 lines of `index-old.php` and count the lines of `index.html` that contain `slot gacor` (section 5.2) | `sha256sum index.php index-old.php index.html sitemap.xml robots.txt google83cb3787dadbd8a3.html`, `cat index.php`, `cat index-old.php \| head -n 30` and `grep -c -i "slot gacor" index.html` |
+| 9 | 9 Dec 2026 (15:38 UTC) | Googlebot and normal-browser check of 11 URLs of the 7 accounts, after the cleaning (section 9) | `./ua_check.sh sites.txt \| tee check-2026-12-09.txt` (the script and its output are below; `sites.txt` holds the real URLs and is not published) |
+
+#### The check script (row 9)
+
+`ua_check.sh`, SHA-256 `312bfe11fb9ee41b324b72f61014a6386d3a5a0d877815e52b318456dfe31e78`:
+
+```bash
+#!/usr/bin/env bash
+GB='Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)'
+VS='Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/124.0 Safari/537.36'
+KW='gacor|sbobet|atlasbet|cuanwin|asia4d'
+T=$(mktemp -d)
+echo "Check run: $(date -u '+%Y-%m-%d %H:%M UTC')"
+printf '%-8s %-14s %-12s %-14s %s\n' ACCOUNT PATH GBOT_BYTES VISITOR_BYTES SPAM_LINES_GBOT
+while read -r acc url; do
+  path="/${url#*://*/}"
+  g=$(curl -s -L -A "$GB" "${url}?x=$RANDOM" -o "$T/g.html" -w '%{size_download}')
+  v=$(curl -s -L -A "$VS" "${url}?x=$RANDOM" -o "$T/v.html" -w '%{size_download}')
+  s=$(grep -ciE "$KW" "$T/g.html")
+  printf '%-8s %-14s %-12s %-14s %s\n' "$acc" "$path" "$g" "$v" "$s"
+done < "$1"
+rm -rf "$T"
+```
+
+Output, `check-2026-12-09.txt`, SHA-256 `2f89f6a66ad45d1b5529c6818544a8c96b2da266e714b18550b70795b4f3b1fb`:
+
+```
+Check run: 2026-12-09 15:38 UTC
+ACCOUNT  PATH           GBOT_BYTES   VISITOR_BYTES  SPAM_LINES_GBOT
+1        /nosotros/     1712522      1712522        0
+2        /              87369        87369          0
+3        /              38294        38294          0
+3        /12_kingston/  38294        38294          0
+3        /13_james/     38294        38294          0
+4        /ofertas/      97417        97418          0
+4        /novedades/    97420        97420          0
+5        /novedades/    37484        37484          0
+5        /tiendas/      37481        37482          0
+6        /              52480        52480          0
+7        /              89945        89945          0
+```
+
+The script counts the lines of the Googlebot response that contain one of five keywords (`gacor`, `sbobet`, `atlasbet`, `cuanwin`, `asia4d`). It does not count occurrences, and it only covers the URLs listed in `sites.txt`.
