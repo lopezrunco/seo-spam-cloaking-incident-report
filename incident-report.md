@@ -452,10 +452,10 @@ The evidence that would settle this, is the hosting provider records (WHM login 
 A more comprehensive scan of the filesystem. In the next audits I will add a check for cloaking (folders in `public_html` named like pages of the site that contain an `index.php`). A comparison of the response to a normal `User-Agent` and to a Googlebot `User-Agent`.
 
 - What I would repeat?
-Collecting and hashing the evidence before cleaning.
+Collecting and hashing the evidence before cleaning. Keeping old backups: Account 7 only appeared because I still had the backup of 11 Aug 2026.
 
 - What I would do differently:
-At first I treated this as a minor event and I didn't expect it to extend to other accounts. Next time, I will collect the evidence in more detail from the first step, date itt, take more screenshots (For example: in Accounts 3, 5 and 6 I didn;t record the earliest file date).
+At first I treated this as a minor event and I didn't expect it to extend to other accounts. Next time, I will collect the evidence in more detail from the first step, date it, take more screenshots (For example: I did not record the earliest file date in Account 6 and I did not run the `User-Agent` test on Account 2 and 5 before cleaning).
 
 ## 12. Open questions
 
