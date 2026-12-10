@@ -466,16 +466,16 @@ The WHM login history, the cPanel login history of each account and the access l
 My earliest date (8 Mar 2026) is a file modification date. The logs and the backups of the agency and the hosting provider would show when the kit first appeared. 
 
 3. Why are some files 0 bytes?
-The `index.html` in the `mail` folder of Account 2, the `index.html` in `novedades` of Account 4 and `home.html` in the `mail` folder of Account 5 are empty. Earlier backups of those accounts would show whether they were emptied or created empty.
+The `index.html` in the `mail` folder of Account 2 (modified 28 Sep 2026, screenshot 11), the `index.html` in `novedades` of Account 4 (modified 29 Mar 2026, screenshot 12) and `home.html` in the `mail` folder of Account 5 are empty. Earlier backups of those accounts would show whether they were emptied or created empty.
 
-4. Which account does each unmatched date blong to?
-Section 6 lists the dates 25 Mar, 18–19 Mar and 25 Mar 2026 without saying which of Accounts 3, 5 or 6 they belong to. Opening each folder again in the File manager would settle it.
+4. What is the earliest file date of Account 6?
+I didn't record it. The kit was removed on 8 Dec 2026. A backup of that account would show it.
 
-5. Do Accounts 2, 4 and 5 serve the spam to crawlers?
-I found the kit files, but I did not run the `User'Agent` test. Running it would answer this.
+5. Did Accounts 2, 5 and 7 serve the spam to crawlers?
+I found the kit files in all three, but I did not run the `User-Agent` test on them before they were cleaned (Account 7: before the rebuild). The kit files suggest it, but only a test on the live site would answer this.
 
-6. Were the 2 agency accounts without the kit ever accessed?
-The logs would show it.
+6. Why did Account 4 show another organization's page to visitors?
+In `/novedades` and `/ofertas` of Account 4, visitors saw pages of another organization (screenshots 16 and 18). That organization's domain is also in the attacker's list of 296 domains. Whether it is also a victim and how its content ended up in the kit, is unknown.
 
 7. Are there more infected sites in the agency?
 Applying the indicators of section 5.4 to all the sites would show it.
