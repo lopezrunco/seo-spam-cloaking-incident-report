@@ -51,13 +51,14 @@ Recommendations:
 - I had access to the filesystems of the sites and all of their CMS administrations. I didn't have shell access. The only server logs I had were the cPanel raw access logs of Account 1, which only cover from `14 Nov 2026 12:16` to `15 Nov 2026 10:37` (UTC) and were downloaded after the cleanup.
 
 - **Method**: 
-    1. After finding the compromise in Account 1, download the evidence and hash it. I did the same for Accounts 2 to 6 when I found them.
+    1. After finding the compromise in Account 1, download the evidence and hash it. I did the same for Accounts 2 to 6 when I found them. For Account 7, I extracted the kit files from my own backup of 11 Aug 2026 on 9 Dec 2026 and hashed them, together with the backup file itself.
     2. Rotate the credentials of the cPanel account and the CMS administrators of Account 1, and the WHM credentials (8 Dec 2026).
     3. Remove the malicious files from the filesystem of Account 1 (10 Nov 2026) and of Accounts 2 to 6 (8 Dec 2026). After each cleaning, run a Googlebot `User-Agent` check.
     4. Make a full backup of Account 1.
-    5. Analyze previous backups (from the agency and from the hosting provider), because the oldest file modification date I found is 8 March 2026, about 8 months before the discovery.
+    5. Analyze previous backups to date the start of the intrusion, because the oldest file modification date I found is 8 March 2026, about 8 months before the discovery. So far I have only analysed my own backup of 11 Aug 2026. I have not looked at backups of the other accounts (Section 12, question 2)
     6. Update all plugins, themes and CMS core in the agency's scope.
-    7. Report Accounts 2 to 6 to my manager (13 Nov 2026).
+    7. Report Accounts 2 to 6 to my manager (13 Nov 2026) and Account 7 (9 Dec 2026).
+    8. Repeat the Googlebot `User-Agent` check on all 7 accounts with a script and keep the output (9 Dec 2026).
 - **Evidence handling**: The evidence was hashed and stored locally in my workstation. Only I can access to the evidence. The malicious `.php` and `.html` were copied and executed in an isolated environment for research purposes.
 - **Limitations** I have no logs from the period of the compromise (the logs I have start on `14 Nov 2026`, after the cleanup), so I cannot say how the attacker gained access to the compromised accounts.
 
