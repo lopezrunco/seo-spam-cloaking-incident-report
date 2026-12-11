@@ -37,8 +37,8 @@ Recommendations:
 - Implement a MFA policy for all the WHM accounts. 
 - Ask the host provider for the logs of all the affected accounts mimimum since February 2026 as well as the WHM and reseller history. 
 
-## 2. Scope, authorization, method and limitations
-- The AppSec audit is mandatory in the agency and the investigation was authorized by my manager. The scope of my investigation goes from the e-Commerce administrator panel to the cPanel account of the website and all the cPanel accounts in our shared hosting.
+## 2. Scope, authorisation, method and limitations
+- The AppSec audit is mandatory in the agency and the investigation was authorised by my manager. The scope of my investigation goes from the e-Commerce administrator panel to the cPanel account of the website and all the cPanel accounts in our shared hosting.
 - I had access to the filesystems of the sites and all of their CMS administrations. I didn't have shell access. The only acces logs I had were the cPanel raw access logs of Account 1, which only cover from `14 Nov 2026 12:16` to `15 Nov 2026 10:37` (UTC) and were downloaded after the cleanup. I also hold some `error_log` files collected together with the evidence (Appendix A), which I have not analysed yet.
 
 - **Method**: 
@@ -46,7 +46,7 @@ Recommendations:
     2. Rotate the credentials of the cPanel account and the CMS administrators of Account 1, and the WHM credentials (8 Dec 2026).
     3. Remove the malicious files from the filesystem of Account 1 (10 Nov 2026) and of Accounts 2 to 6 (8 Dec 2026). After each cleaning, run a Googlebot `User-Agent` check.
     4. Make a full backup of Account 1.
-    5. Analyze previous backups to date the start of the intrusion, because the oldest file modification date I found is 8 March 2026, about 8 months before the discovery. So far I have only analysed my own backup of 11 Aug 2026. I have not looked at backups of the other accounts (Section 12, question 2)
+    5. Analyse previous backups to date the start of the intrusion, because the oldest file modification date I found is 8 March 2026, about 8 months before the discovery. So far I have only analysed my own backup of 11 Aug 2026. I have not looked at backups of the other accounts (Section 12, question 2)
     6. Update all plugins, themes and CMS core in the agency's scope.
     7. Report Accounts 2 to 6 to my manager (13 Nov 2026) and Account 7 (9 Dec 2026).
     8. Repeat the Googlebot `User-Agent` check on all 7 accounts with a script and keep the output (9 Dec 2026).
@@ -79,7 +79,7 @@ Recommendations:
 | 13 Nov 2026 | Email | Incident escalation updated | *Confirmed* |
 | 21 Nov 2026 | Brave DevTools (screenshots 13 and 14) | Googlebot User-Agent test on Accounts 3 and 6: both sites returned gambling pages | *Confirmed* |
 | 8 Dec 2026 | cPanel File Manager | Kit files in the root of Account 3 `public_html` downloaded and hashed (`v3`), before the cleaning | *Confirmed* |
-| 8 Dec 2026 | Brave browser (screenshots 16, 17 and 18) | Account 4 before the cleaning: `/ofertas` returned a gambling page to a Googlebot `User-Agent`. With a normal browser, `/ofertas` and `/novedades` showed another organization's pages. | *Confirmed* |
+| 8 Dec 2026 | Brave browser (screenshots 16, 17 and 18) | Account 4 before the cleaning: `/ofertas` returned a gambling page to a Googlebot `User-Agent`. With a normal browser, `/ofertas` and `/novedades` showed another organisation's pages. | *Confirmed* |
 | 8 Dec 2026 | cPanel File Manager | Malicious files removed from Accounts 2 to 6, after my manager's instruction. | *Confirmed* |
 | 8 Dec 2026 | `curl` | Googlebot `User-Agent` check on Accounts 2 to 6 after the cleaning. Result: clean. | *Confirmed* |
 | 8 Dec 2026 | WHM | WHM credentials rotated | *Confirmed* |
@@ -106,7 +106,7 @@ There, I found a `/nosotros` directory containing unknown files, all of them las
 
 ![03 - files found in public_html nosotros](figures/03-files-found-in-public_html-nosotros.png)
 
-At this moment I recognized that this was a cybersecurity incident, so I stopped the audit, started collecting evidence and clean the malicious files.
+At this moment I recognised that this was a cybersecurity incident, so I stopped the audit, started collecting evidence and clean the malicious files.
 
 A look to the files revealed that, when visiting the `/nosotros` page, some content was being served to regular users, but a completelly different content was being served to the bots. This technique is called `Cloaking`.
 
@@ -266,7 +266,7 @@ I followed the links in the file to the spam sites. On one of them, `web.serdang
 
 ![List of potentially infected sites](figures/10-potentially-infected-sites.png)
 
-In that list, I recognized **7** domains as clients of our agency.
+In that list, I recognised **7** domains as clients of our agency.
 
 I checked those 7 accounts in WHM and found cloaking kit files in **6** of them. Section 6 lists them with the location of the files and the earliest file date for each.
 
@@ -291,7 +291,7 @@ This shows the sites respond differently to the `Googlebot User-Agent` string. I
 
 ![](figures/14-account-6-googlebot-user-agent.png)
 
-On 8 Dec 2026, before the cleaning, I ran the same test on Account 4. With a Googlebot `User-Agent`, `/ofertas` returned a gambling page (`ATLASBET88`). With a normal browser, `/ofertas` and `/novedades` showed pages of another organization instead of the client's own content.
+On 8 Dec 2026, before the cleaning, I ran the same test on Account 4. With a Googlebot `User-Agent`, `/ofertas` returned a gambling page (`ATLASBET88`). With a normal browser, `/ofertas` and `/novedades` showed pages of another organisation instead of the client's own content.
 
 ![16 - account 4 ofertas normal visitor](figures/16-account-4-ofertas-normal-visitor.png)
 
@@ -387,7 +387,7 @@ The `robots.txt` with SHA-256 `83d264c49ef8f9565e60fb620cfe6e170fc957b92281bc431
 
 ## 6. Scope of the incident
 
-I recognized 7 domains as clients of our agency and checked all 7. The kit was live in 6 of them (Accounts 1 to 6). The Account 7 was clean when I checked, but a backup of the old website from 11 Aug 2026 contains the same kit, so all 7 were infected at some point.
+I recognised 7 domains as clients of our agency and checked all 7. The kit was live in 6 of them (Accounts 1 to 6). The Account 7 was clean when I checked, but a backup of the old website from 11 Aug 2026 contains the same kit, so all 7 were infected at some point.
 
 | Account | Evidence folder | Where the kit was found | Earliest file date (File Manager) | Verified by |
 |---|---|---|---|---|
@@ -408,7 +408,7 @@ I recognized 7 domains as clients of our agency and checked all 7. The kit was l
 | Hypothesis | Evidence for | Evidence against | How to test | Status |
 |---|---|---|---|---|
 | The agency's WHM or reseller account was compromised | The kit was found in all 7 agency accounts I checked (6 live, 1 in a backup), all under the same WHM. The attacker's directory listing had those 7 agency domains among its 296. Identical files appear in different clients' accounts (`index.php` in Accounts 3, 4 and 7, the Google verification file in Accounts 1, 3 and 5). | Nothing I found points directly against it, but without WHM logs I cannot exclude a separate break-in into each account. File dates differ between accounts (8 to 19 Mar 2026, taking the earliest date of each account where recorded), which fits one actor over several days, but also several separate break-ins. | Ask the host for the WHM and reseller login history and the access logs since Feb 2026. Check WHM for unknown users, API tokens or password changes. | *Likely* |
-| The hosting provider's server was compromised | No evidence in favor. No access to hosting provider server | No evidence against. No access to hosting provider server | Ask hosting provider for confirmation | *Unknown* |
+| The hosting provider's server was compromised | No evidence in favour. No access to hosting provider server | No evidence against. No access to hosting provider server | Ask hosting provider for confirmation | *Unknown* |
 | The cPanel credentials of each account were stolen separately | No direct evidence. File dates differ between accounts (8 to 19 Mar 2026, taking the earliest date of each account where recorded), which would also fit separate break-ins. | Identical files in different clients' accounts (`index.php` in Accounts 3, 4 and 7, the Google verification file in Accounts 1, 3 and 5) point to one kit or one operator. Seven separate credential thefts under one WHM would be a less simple explanation, although not impossible (for example if the same password was reused). | Ask whether passwords were shared or reused across the accounts. Request the cPanel login history of each account. Check whether the account emails appear in public breach data. | *Hypothesis* |
 | A vulnerability in cPanel or WHM was exploited | No evidence to support this | No evidence against this | Ask hosting provider for evidence | *Unknown* |
 
@@ -427,7 +427,7 @@ The evidence that would settle this, is the hosting provider records (WHM login 
 
 - Account 1: A crawler `User-Agent` received a spam page of 1,145,954 bytes, versus 225,509 bytes for a normal browser (curl test, section 6). Visitors saw a static copy of the page instead of the live one, and the style were broken after the audit's update round.
 - Accounts 3 and 6: A Googlebot `User-Agent` in the browser returned gambling pages (screenshots 13 and 14).
-- Account 4: On 8 Dec 2026, before the cleaning, `/ofertas` returned a gambling page to a Googlebot `User-Agent` (Screenshot 17). With a normal browser, `/ofertas` and `/novedades` showed pages of another organization, not the client's own content (Screenshots 16 and 18).
+- Account 4: On 8 Dec 2026, before the cleaning, `/ofertas` returned a gambling page to a Googlebot `User-Agent` (Screenshot 17). With a normal browser, `/ofertas` and `/novedades` showed pages of another organisation, not the client's own content (Screenshots 16 and 18).
 - Hidden links: `mail/index.html` of Account 1 holds  8,120 hidden links to the client's own `/nosotros` page (section 5.2).
 
 **Potential impact:**
@@ -491,8 +491,8 @@ I didn't record it. The kit was removed on 8 Dec 2026. A backup of that account 
 5. Did Accounts 2, 5 and 7 serve the spam to crawlers?
 I found the kit files in all three, but I did not run the `User-Agent` test on them before they were cleaned (Account 7: before the rebuild). The kit files suggest it, but only a test on the live site would answer this.
 
-6. Why did Account 4 show another organization's page to visitors?
-In `/novedades` and `/ofertas` of Account 4, visitors saw pages of another organization (screenshots 16 and 18). That organization's domain is also in the attacker's list of 296 domains. Whether it is also a victim and how its content ended up in the kit, is unknown.
+6. Why did Account 4 show another organisation's page to visitors?
+In `/novedades` and `/ofertas` of Account 4, visitors saw pages of another organisation (screenshots 16 and 18). That organisation's domain is also in the attacker's list of 296 domains. Whether it is also a victim and how its content ended up in the kit, is unknown.
 
 7. Are there more infected sites in the agency?
 Applying the indicators of section 5.4 to all the sites would show it.
@@ -720,7 +720,7 @@ Each screenshot is named with its number and the account (when it belongs to one
 The publication of this report was allowed in writing by my manager on 9 Dec 2026.
 
 **Privacy:**
-Client domains, hostnames, names of people, organizations, phone numers and session details were covered. I used black boxes, [CLIENT_DOMAIN] in the text and defanged indicators.
+Client domains, hostnames, names of people, organisations, phone numers and session details were covered. I used black boxes, [CLIENT_DOMAIN] in the text and defanged indicators.
 
 **Not published:**
 The evidence files (kit files, backups, logs) are kept private. Only the hashes are published.
