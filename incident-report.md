@@ -1,14 +1,5 @@
 # Incident Report: SEO-Spam Cloaking Kit Found in Seven Hosting Accounts
 
-## Writing rules (delete before publishing)
-
-1. **One claim = one piece of evidence.** If you cannot point to a screenshot, file, log line or hash, label the claim *Hypothesis* or *Unknown*.
-2. **Never paste code or output you did not copy from the real evidence.** Give the file name, its hash and line numbers. If you simplify something, write "simplified".
-3. **Numbers live in one place.** Decide the final count of domains, accounts and dates once, and reuse them everywhere.
-4. **Times in UTC.** Say where each time comes from (file manager, log, header).
-5. **Cite outside sources and write in your own words.** Do not copy sentences from articles.
-6. **Redact with solid black boxes** (not blur). Defang indicators: `hxxps://example[.]com`.
-
 ---
 
 | Field | Value |
