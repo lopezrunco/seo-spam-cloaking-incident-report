@@ -720,7 +720,7 @@ Each screenshot is named with its number and the account (when it belongs to one
 The publication of this report was allowed in writing by my manager on 9 Dec 2026.
 
 **Privacy:**
-Client domains, hostnames, names of people, organisations, phone numbers and session details were covered. I used black boxes, [CLIENT_DOMAIN] in the text and defanged indicators.
+Client domains, hostnames, names of people, organisations, phone numbers and session details were covered. I used black boxes in the screenshots, [CLIENT_DOMAIN] in the text and defanged indicators (`[.]`) in the prose and tables. Code blocks quote the original files and command output, so they keep the original text of the attacker's domains. GitHub does not turn code blocks into links.
 
 **Not published:**
 The evidence files (kit files, backups, logs) are kept private. Only the hashes are published.
